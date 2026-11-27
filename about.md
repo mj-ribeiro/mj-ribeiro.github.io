@@ -92,7 +92,7 @@ title: About
         </p>
 
         <div class="about-links">
-            <a href="http://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K8457340D4" target="_blank">Lattes</a>
+            <a href="https://busca-cv-lattes.cnpq.br/curriculo/8231600262261719" target="_blank">Lattes</a>
             <a href="https://mj-ribeiro.github.io/cv.pdf" target="_blank">CV</a>
         </div>
     </div>
