@@ -84,14 +84,32 @@ title: About
         <h1>Welcome to my website!</h1>
 
         <p>
-         Marcos Ribeiro holds a Ph.D. in Applied Economics from the University of São Paulo (FEARP-USP), Brazil.
-	 He is currently a postdoctoral researcher and his main research focuses on the effects of automation technologies on the labor market.
-         Prior to joining academia in Barcelona, Ribeiro spent three years in the private sector as a data 
-	 scientist at an agribusiness company. His research focuses on structural and technological change, labor market 
-	 dynamics, and economic development. His main areas of interest include numerical methods, machine learning and econometrics. 
-         His articles have been published in journals such as the Journal of Macroeconomics, among others.
-       </p>
+            Marcos Ribeiro holds a Ph.D. in Applied Economics from the 
+            University of São Paulo (FEARP-USP), Brazil, where he is currently 
+            a postdoctoral researcher. His research lies at the intersection 
+            of macroeconomics, technological change, and labor economics, 
+            with a particular emphasis on the economic implications of 
+            automation, artificial intelligence, and structural transformation.
+        </p>
 
+        <p>
+            His work combines quantitative economic modeling, computational 
+            methods, and econometric analysis to investigate how technological 
+            advances reshape labor markets, income distribution, and 
+            economic development.
+        </p>
+
+        <p>
+            He has international research experience at the University of 
+            Barcelona and previously spent three years in the private sector 
+            as a data scientist in the agribusiness industry.
+        </p>
+
+        <p>
+            His research has been published in international peer-reviewed 
+            journals, including the <em>Journal of Macroeconomics</em>, <em>
+            World Development</em> and <em>Economic Modelling</em>.
+        </p>
         <div class="about-links">
             <a href="https://busca-cv-lattes.cnpq.br/curriculo/8231600262261719" target="_blank">Lattes</a>
             <a href="https://mj-ribeiro.github.io/cv.pdf" target="_blank">CV</a>
