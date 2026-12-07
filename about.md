@@ -85,8 +85,8 @@ title: About
 
         <p>
          Marcos Ribeiro holds a Ph.D. in Applied Economics from the University of São Paulo (FEARP-USP), Brazil.
-	 He is currently a postdoctoral and visiting researcher in the Department of Economic Theory at the Universitat
-	 de Barcelona. Prior to joining academia in Barcelona, Ribeiro spent three years in the private sector as a data 
+	 He is currently a postdoctoral researcher and his main research focuses on the effects of automation technologies on the labor market.
+         Prior to joining academia in Barcelona, Ribeiro spent three years in the private sector as a data 
 	 scientist at an agribusiness company. His research focuses on structural and technological change, labor market 
 	 dynamics, and economic development. His main areas of interest include numerical methods, machine learning and econometrics. 
          His articles have been published in journals such as the Journal of Macroeconomics, among others.
