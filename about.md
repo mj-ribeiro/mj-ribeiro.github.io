@@ -84,12 +84,13 @@ title: About
         <h1>Welcome to my website!</h1>
 
         <p>
-            I am an economist with a PhD in Applied Economics from FEARP-USP. I am currently based in Barcelona, Spain, where I conduct research with Professor Bruno Delalibera at the University of Barcelona.
-        </p>
-
-        <p>
-            My main research interests include data science, machine learning, econometrics, macroeconomics, and computational economics. I am also interested in the economic impacts of automation and artificial intelligence.
-        </p>
+         Marcos Ribeiro holds a Ph.D. in Applied Economics from the University of São Paulo (FEARP-USP), Brazil.
+	 He is currently a postdoctoral and visiting researcher in the Department of Economic Theory at the Universitat
+	 de Barcelona. Prior to joining academia in Barcelona, Ribeiro spent three years in the private sector as a data 
+	 scientist at an agribusiness company. His research focuses on structural and technological change, labor market 
+	 dynamics, and economic development. His main areas of interest include numerical methods, machine learning and econometrics. 
+         His articles have been published in journals such as the Journal of Macroeconomics, among others.
+       </p>
 
         <div class="about-links">
             <a href="https://busca-cv-lattes.cnpq.br/curriculo/8231600262261719" target="_blank">Lattes</a>

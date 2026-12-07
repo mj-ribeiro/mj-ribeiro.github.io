@@ -125,6 +125,14 @@ title: Research
     </li>
 
     <li>
+        <span class="paper-title">Measuring Unemployment Insurance Generosity. A Replication of Pallage et al. (Political Analysis, 2013)</span>.
+        <a href="https://jcr-econ.org/measuring-unemployment-insurance-generosity-replication/">[<em>Link</em>]</a>.<br>
+        With <a href="https://sites.google.com/view/fernandobarros/home?authuser=0">Fernando Barros Jr</a> and Cesar F. Sousa.<br>
+	<em>Journal of Comments and Replications in Economics</em>, 2026.
+    </li>
+
+
+    <li>
         <span class="paper-title">Non-linear Incentives and Intertemporal Consistency in Inflation Targeting Regimes</span>.
 	    <a href="https://mj-ribeiro.github.io/non_linear.pdf">[<em>Preprint</em>]</a>
         <a href="https://www.tandfonline.com/doi/full/10.1080/10168737.2025.2481624?src=">[<em>Link</em>]</a>.<br>
@@ -181,13 +189,7 @@ title: Research
 
 <ul class="paper-list">
 
-    <li>
-        <span class="paper-title">Measuring Unemployment Insurance Generosity: Replication and Corrigendum</span>.
-        <a href="https://mj-ribeiro.github.io/gr.pdf">[<em>Link</em>]</a>.<br>
-        With <a href="https://sites.google.com/view/fernandobarros/home?authuser=0">Fernando Barros Jr</a> and Cesar F. Sousa.<br>
-        <span class="paper-status">Accepted, Journal of Comments and Replications in Economics.</span>
-    </li>
-
+   
      <li>
         <span class="paper-title">Bits vs. Atoms: Drivers of Digital and Traditional Goods Trade</span>
         <a href="https://mj-ribeiro.github.io/digital_trade.pdf">[<em>Link</em>]</a>.<br>
